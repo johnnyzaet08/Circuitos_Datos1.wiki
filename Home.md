@@ -7,11 +7,8 @@ Breve descripcion del problema:
  
 Diagrama de clases del proyecto.
 
-!
+![](https://lucid.app/publicSegments/view/ebc3cb7a-6bf3-4423-8a67-c643bb520582/image.png)
 
-Diagrama de arquitectura.
-
-!
 
 Descripción de las estructuras de datos desarrolladas.
   En este proyecto se le dio uso a las estructuras de datos listas, 
